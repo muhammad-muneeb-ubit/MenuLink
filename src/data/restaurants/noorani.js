@@ -208,7 +208,7 @@ export default {
   },
   menu: [
     {
-      category: "Special",
+      category: "Special Items",
       items: [
         { name: "Shami Kabab", price: 80 },
         { name: "Qeema Kabab", price: 90 },
@@ -225,7 +225,7 @@ export default {
       ],
     },
     {
-      category: "Half Time",
+      category: "Half Items",
       items: [
         { name: "Chicken Boti Half", price: 250 },
         { name: "Beef Boti Half", price: 250 },
@@ -269,7 +269,7 @@ export default {
         { name: "Chicken Tikka Chest", price: 480 },
         { name: "Chicken Tikka Leg", price: 400 },
         { name: "Balochi Tikka", price: 550 },
-        { name: "Malai Tikka", price: 530 },
+        { name: "Malai Tikka Chest", price: 530 },
         { name: "Chicken Malai Boti", price: 600 },
         { name: "Chicken Boti", price: 500 },
         { name: "Beef Boti", price: 500 },
@@ -342,7 +342,7 @@ export default {
       category: "Pasta & Lasagna",
       items: [
         ...sized("Lasagna", [450, 300, null]),
-        ...sized("Lasagna + Curry", [550, 450, null]),
+        ...sized("Lasagna + Creamy", [550, 450, null]),
         ...sized("Cream Pasta", [500, 400, null]),
         ...sized("Regular Pasta", [400, 250, null]),
         ...sized("Special Chili Pasta", [400, 250, null]),
