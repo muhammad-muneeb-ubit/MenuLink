@@ -35,4 +35,12 @@ export const restaurants = [
     description: "A dedicated online menu page for A1 Restaurant.",
     comingSoon: true,
   },
+  {
+    slug: "/noorani-menu",
+    name: "Noorani Restaurant & Pakwan Center",
+    type: "Restaurant menu",
+    initials: "NP",
+    description: "A dedicated online menu page for Noorani Restaurant & Pakwan Center.",
+    load: () => import("./noorani.js"),
+  },
 ];
